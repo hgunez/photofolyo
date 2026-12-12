@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Güncel Uçuş Fırsatları</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday travel, cheerful but exact
+   IDEA an airport departure board plus boarding passes you tap
+   PICTURE sky band with a dotted flight path and the cheapest fare large
+   COLOUR sky #1F6FEB ground band, white cards, coral #FF4D5E accent, ink #0E1B33
+   TYPE Outfit display + Inter text
+   LAYOUT sky band on top, then a grid of pass cards; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#F3F7FF,#0B1426);--card:light-dark(#FFFFFF,#13213C);--ink:light-dark(#0E1B33,#EEF3FF);--soft:light-dark(#5B6782,#A9B6D3);--line:light-dark(#DCE4F2,#24365A);--sky:#1F6FEB;--sky2:#0B3FA8;--hot:#FF4D5E}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.fiyat,.sehir{font-family:Outfit,Inter,sans-serif}
+.gok{background:linear-gradient(160deg,var(--sky) 0%,var(--sky2) 100%);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(70px,9vw,110px);position:relative;overflow:hidden}
+.gok svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ic{position:relative;max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:end}
+.marka{font-weight:600;font-size:15px;opacity:.9;margin:0 0 10px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+.alt{margin:0;font-size:17px;max-width:46ch;opacity:.92}
+.ozet{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:18px 20px}
+.ozet small{display:block;font-size:14px;opacity:.9}
+.ozet b{display:block;font-family:Outfit,sans-serif;font-size:clamp(40px,7vw,64px);line-height:1;letter-spacing:-.03em;margin:6px 0}
+.ozet span{font-size:14px;opacity:.9}
+main{max-width:1100px;margin:-56px auto 0;padding:0 max(4vw,16px) 40px;position:relative}
+.liste{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:18px}
+.kart{display:grid;grid-template-columns:150px minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;color:inherit;text-decoration:none;box-shadow:0 10px 30px -18px rgba(11,63,168,.45);transition:transform .2s}
+.kart:hover{transform:translateY(-2px)}
+.kart:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.kart img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:1}
+.gov{padding:16px 18px;display:flex;flex-direction:column;gap:6px;border-left:2px dashed var(--line)}
+.ust{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.sehir{font-weight:800;font-size:26px;line-height:1.1;letter-spacing:-.02em}
+.ulke{color:var(--soft);font-size:14px;white-space:nowrap}
+.bilgi{font-size:14px;color:var(--soft)}
+.bilgi b{color:var(--ink);font-weight:600}
+.alt2{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-top:auto;flex-wrap:wrap}
+.fiyat{font-weight:800;font-size:30px;color:var(--hot);letter-spacing:-.02em;white-space:nowrap;line-height:1}
+.fiyat small{font-size:15px;font-weight:700}
+.kb{font-size:13px;color:var(--soft)}
+.dugme{background:var(--hot);color:#fff;font-weight:600;font-size:15px;padding:11px 16px;border-radius:999px;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center}
+h2{font-size:24px;margin:40px 0 14px;letter-spacing:-.01em}
+.eski .kart{opacity:.7}
+.eski .fiyat{color:var(--soft)}
+.not{margin:28px 0 0;font-size:14px;color:var(--soft);max-width:70ch}
+footer{border-top:1px solid var(--line);margin-top:28px;padding-top:16px;font-size:13px;color:var(--soft)}
+.bos{padding:24px;border:1px dashed var(--line);border-radius:18px;color:var(--soft)}
+@media(max-width:720px){.ic{grid-template-columns:1fr}}
+@media(max-width:480px){.kart{grid-template-columns:110px minmax(0,1fr)}.sehir{font-size:22px}.fiyat{font-size:26px}.gov{padding:12px 14px}}
+@media(prefers-reduced-motion:reduce){.kart{transition:none}}
+</style>
+</head>
+<body>
+<header class="gok">
+<svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<path d="M-20 360 C 300 200, 700 380, 1220 60" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
+<g transform="translate(1040 140) rotate(-30)"><path d="M0-22c2.4 0 4 2.4 4 6.4V-5l17 10v4.6L4 5.2v10.4l5.2 4v3.6L0 20.8l-9.2 2.4v-3.6l5.2-4V5.2L-21 9.6V5l17-10v-10.6C-4-19.6-2.4-22 0-22z" fill="#fff" opacity=".9"/></g>
+<circle cx="140" cy="70" r="110" fill="rgba(255,255,255,.07)"/><circle cx="980" cy="420" r="200" fill="rgba(255,255,255,.06)"/>
+</svg>
+<div class="ic">
+<div>
+<p class="marka">Ucuz Uçuş · @photofolyo</p>
+<h1 id="baslik">İstanbul'dan direkt uçuş fırsatları</h1>
+<p class="alt">Instagram postlarındaki uçuşların bilet linkleri burada. Karta dokun, satıcının sayfası açılsın.</p>
+</div>
+<div class="ozet"><small>En ucuz gidiş-dönüş, kişi başı</small><b id="enucuz">–</b><span id="enucuzne"></span></div>
+</div>
+</header>
+<main>
+<div class="liste" id="guncel"><div class="bos">Fırsatlar yükleniyor…</div></div>
+<section id="oncekiBlok" hidden>
+<h2>Önceki fırsatlar</h2>
+<p class="kb" style="margin:-6px 0 14px">Bu fiyatlar artık güncel olmayabilir; satıcı sitesinde kontrol et.</p>
+<div class="liste eski" id="onceki"></div>
+</section>
+<p class="not" id="not"></p>
+<footer>Bilet satmıyoruz; linkler satıcı sayfasına gider. Satın almadan önce fiyatı, tarihi ve bagaj kurallarını kontrol et. Son güncelleme: <span id="saat">–</span></footer>
+</main>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tl=n=>Math.ceil(Number(n)).toLocaleString('tr-TR');
+const kart=d=>`<a class="kart" href="${esc(d.link)}" target="_blank" rel="noopener">
+<img src="${esc(d.img)}" alt="${esc(d.sehir)} uçuş fırsatı görseli" loading="lazy">
+<div class="gov"><div class="ust"><span class="sehir">${esc(d.sehir)}</span><span class="ulke">${esc(d.bayrak)} ${esc(d.ulke)}</span></div>
+<div class="bilgi"><b>${esc(d.rota)}</b> · ${esc(d.havayolu)} · direkt</div>
+<div class="bilgi">${esc(d.tarih)} · ${esc(d.sure)}</div>
+<div class="alt2"><div><div class="fiyat">${tl(d.fiyat)} <small>TL</small></div><div class="kb">kişi başı${(d.kisi||4)>1?` · ${d.kisi||4} kişi ${tl(d.toplam)} TL`:''}</div></div><span class="dugme">Bileti gör · ${esc(d.satici)}</span></div></div></a>`;
+fetch('deals.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{
+const g=v.guncel||[],o=v.onceki||[];
+document.getElementById('guncel').innerHTML=g.length?g.map(kart).join(''):'<div class="bos">Şu an yayında fırsat yok. Yeni postları takip et.</div>';
+if(o.length){document.getElementById('onceki').innerHTML=o.map(kart).join('');document.getElementById('oncekiBlok').hidden=false}
+if(g.length){const m=g.reduce((a,b)=>a.fiyat<=b.fiyat?a:b);document.getElementById('enucuz').textContent=tl(m.fiyat)+' TL';document.getElementById('enucuzne').textContent=m.sehir+' · '+m.tarih}
+if(v.baslik)document.getElementById('baslik').textContent=v.baslik;
+document.getElementById('not').textContent=v.not||'';
+document.getElementById('saat').textContent=v.guncelleme||'';
+}).catch(()=>{document.getElementById('guncel').innerHTML='<div class="bos">Fırsatlar şu an yüklenemedi. Sayfayı yenile.</div>'});
+}
+</script>
+</body>
+</html>
