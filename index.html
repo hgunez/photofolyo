@@ -89,7 +89,7 @@ const tl=n=>Math.ceil(Number(n)).toLocaleString('tr-TR');
 const kart=d=>`<a class="kart" href="${esc(d.link)}" target="_blank" rel="noopener">
 <img src="${esc(d.img)}" alt="${esc(d.sehir)} uçuş fırsatı görseli" loading="lazy">
 <div class="gov"><div class="ust"><span class="sehir">${esc(d.sehir)}</span><span class="ulke">${esc(d.bayrak)} ${esc(d.ulke)}</span></div>
-<div class="bilgi"><b>${esc(d.rota)}</b> · ${esc(d.havayolu)} · direkt</div>
+<div class="bilgi"><b>${esc(d.rota)}</b> · ${esc(d.havayolu)}</div>
 <div class="bilgi">${esc(d.tarih)} · ${esc(d.sure)}</div>
 <div class="alt2"><div><div class="fiyat">${tl(d.fiyat)} <small>TL</small></div><div class="kb">kişi başı${(d.kisi||4)>1?` · ${d.kisi||4} kişi ${tl(d.toplam)} TL`:''}</div></div><span class="dugme">Bileti gör · ${esc(d.satici)}</span></div></div></a>`;
 fetch('deals.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{
