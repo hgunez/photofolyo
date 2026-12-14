@@ -1,7 +1,41 @@
 {
- "guncelleme": "13.12.2026 00:15",
- "baslik": "İstanbul'dan Debrecen: 2.970 TL",
+ "guncelleme": "14.12.2026 09:45",
+ "baslik": "İstanbul'dan Şarm El-Şeyh: 5.919 TL",
  "guncel": [
+  {
+   "sehir": "Şarm El-Şeyh",
+   "ulke": "Mısır",
+   "bayrak": "🇪🇬",
+   "rota": "SAW ⇄ SSH · direkt",
+   "havayolu": "AJet",
+   "tarih": "16 – 23 Aralık 2026",
+   "sure": "7 gece",
+   "fiyat": 5919,
+   "toplam": 5919,
+   "kisi": 1,
+   "img": "img/sarm-el-seyh-261214.jpg",
+   "link": "https://kiwi.com/u/83xxfcv7kd",
+   "satici": "Kiwi.com · 1 kişilik aramada, 3 kaynakta doğrulandı",
+   "vize": "Kapı vizesi"
+  },
+  {
+   "sehir": "Almatı",
+   "ulke": "Kazakistan",
+   "bayrak": "🇰🇿",
+   "rota": "ADB ⇄ ALA · direkt",
+   "havayolu": "SunExpress",
+   "tarih": "5 – 10 Şubat 2027",
+   "sure": "5 gece",
+   "fiyat": 10715,
+   "toplam": 10715,
+   "kisi": 1,
+   "img": "img/almati-261214.jpg",
+   "link": "https://kiwi.com/u/uc8br4qpyc",
+   "satici": "Kiwi.com · 1 kişilik aramada, 3 kaynakta doğrulandı",
+   "vize": "Vizesiz giriş"
+  }
+ ],
+ "onceki": [
   {
    "sehir": "Debrecen",
    "ulke": "Macaristan",
@@ -97,9 +131,7 @@
    "link": "https://kiwi.com/u/q4qygfdvdw",
    "satici": "Kiwi.com · 1 kişilik aramada, 2 kaynakta doğrulandı",
    "vize": "Vize gerekli"
-  }
- ],
- "onceki": [
+  },
   {
    "sehir": "Budapeşte",
    "ulke": "Macaristan",
@@ -195,102 +227,6 @@
    "link": "https://kiwi.com/u/s7n4vvbrtr",
    "satici": "Kiwi.com · 1 kişilik aramada doğrulandı · 1 bagaj dahil",
    "vize": "Elektronik izin"
-  },
-  {
-   "sehir": "Paris",
-   "ulke": "Fransa",
-   "bayrak": "🇫🇷",
-   "rota": "IST ⇄ ORY · direkt",
-   "havayolu": "Transavia France",
-   "tarih": "9 – 14 Şubat 2027",
-   "sure": "5 gece",
-   "fiyat": 7291,
-   "toplam": 7291,
-   "kisi": 1,
-   "img": "img/paris-261211.jpg",
-   "link": "https://kiwi.com/u/jrrzhtzg8c",
-   "satici": "Kiwi.com · 1 kişilik aramada doğrulandı",
-   "vize": "Schengen vizesi"
-  },
-  {
-   "sehir": "Milano",
-   "ulke": "İtalya",
-   "bayrak": "🇮🇹",
-   "rota": "SAW ⇄ BGY · direkt · gidiş 3 sa",
-   "havayolu": "AJet",
-   "tarih": "10 – 17 Şubat 2027",
-   "sure": "7 gece",
-   "fiyat": 8237,
-   "toplam": 32948,
-   "kisi": 4,
-   "img": "img/milano-261211.jpg",
-   "link": "https://kiwi.com/u/yvbbdk96hh",
-   "satici": "Kiwi.com · 4 kişilik aramada doğrulandı",
-   "vize": "Schengen vizesi"
-  },
-  {
-   "sehir": "Berlin",
-   "ulke": "Almanya",
-   "bayrak": "🇩🇪",
-   "rota": "AYT ⇄ BER · direkt · gidiş 3 sa 35 dk",
-   "havayolu": "Freebird",
-   "tarih": "25 Aralık 2026 – 1 Ocak 2027",
-   "sure": "7 gece",
-   "fiyat": 3321,
-   "toplam": 13282,
-   "kisi": 4,
-   "img": "img/berlin-261211.jpg",
-   "link": "https://kiwi.com/u/rcwp4qjruu",
-   "satici": "Kiwi.com · 4 kişilik aramada doğrulandı",
-   "vize": "Schengen vizesi"
-  },
-  {
-   "sehir": "Dubai",
-   "ulke": "BAE",
-   "bayrak": "🇦🇪",
-   "rota": "AYT ⇄ SHJ · direkt · gidiş 4 sa 10 dk",
-   "havayolu": "Pegasus",
-   "tarih": "8 – 16 Ocak 2027",
-   "sure": "7 gece",
-   "fiyat": 9224,
-   "toplam": 36895,
-   "kisi": 4,
-   "img": "img/dubai-261211.jpg",
-   "link": "https://kiwi.com/u/zsnqnk4fnn",
-   "satici": "Kiwi.com · 4 kişilik aramada doğrulandı",
-   "vize": "Vize gerekli"
-  },
-  {
-   "sehir": "Şarm El-Şeyh",
-   "ulke": "Mısır",
-   "bayrak": "🇪🇬",
-   "rota": "AYT ⇄ SSH · direkt · gidiş 1 sa 55 dk",
-   "havayolu": "Pegasus",
-   "tarih": "18 – 25 Ocak 2027",
-   "sure": "6 gece",
-   "fiyat": 5517,
-   "toplam": 22067,
-   "kisi": 4,
-   "img": "img/sarm-el-seyh-261211.jpg",
-   "link": "https://kiwi.com/u/g8qnw2tf7u",
-   "satici": "Kiwi.com · 4 kişilik aramada doğrulandı",
-   "vize": "Kapı vizesi"
-  },
-  {
-   "sehir": "Prag",
-   "ulke": "Çekya",
-   "bayrak": "🇨🇿",
-   "rota": "SAW ⇄ PRG · direkt · gidiş 2 sa 45 dk",
-   "havayolu": "Pegasus / AJet",
-   "tarih": "13 – 16 Ocak 2027",
-   "sure": "3 gece",
-   "fiyat": 6337,
-   "toplam": 25348,
-   "kisi": 4,
-   "img": "img/prag-261211-1.jpg",
-   "link": "https://www.google.com/travel/flights?q=Flights%20to%20PRG%20from%20SAW%20on%202027-01-13%20through%202027-01-16%20nonstop%20for%204%20adults&curr=TRY&hl=en&gl=TR",
-   "satici": "Google Flights (Tineo) · 4 kişilik aramada doğrulandı",
-   "vize": "Schengen vizesi"
   }
  ],
  "not": "Fiyatlar kişi başı gidiş-dönüş, vergiler dahil, bagaj hariç. Kişi sayısı her satırda belirtilen aramada hesaplanmıştır. Fiyatlar tarama fiyatlarıdır, satıcı sitesinde değişebilir."
