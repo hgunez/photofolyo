@@ -1,7 +1,41 @@
 {
- "guncelleme": "14.12.2026 09:45",
- "baslik": "İstanbul'dan Şarm El-Şeyh: 5.919 TL",
+ "guncelleme": "15.12.2026 12:15",
+ "baslik": "İtalya: Milano 6.604 TL, Roma 7.906 TL",
  "guncel": [
+  {
+   "sehir": "Milano",
+   "ulke": "İtalya",
+   "bayrak": "🇮🇹",
+   "rota": "AYT ⇄ MXP · direkt",
+   "havayolu": "SunExpress",
+   "tarih": "19 – 22 Ocak 2027",
+   "sure": "3 gece",
+   "fiyat": 6604,
+   "toplam": 6604,
+   "kisi": 1,
+   "img": "img/milano-261215.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20MXP%20on%202027-01-19%20through%202027-01-22%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı (Kiwi'de 7.048 TL)",
+   "vize": "Schengen vizesi"
+  },
+  {
+   "sehir": "Roma",
+   "ulke": "İtalya",
+   "bayrak": "🇮🇹",
+   "rota": "SAW ⇄ FCO · direkt",
+   "havayolu": "AJet",
+   "tarih": "23 – 28 Mart 2027",
+   "sure": "5 gece",
+   "fiyat": 7906,
+   "toplam": 7906,
+   "kisi": 1,
+   "img": "img/roma-261215.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SAW%20to%20FCO%20on%202027-03-23%20through%202027-03-28%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı (Kiwi'de 8.403 TL)",
+   "vize": "Schengen vizesi"
+  }
+ ],
+ "onceki": [
   {
    "sehir": "Şarm El-Şeyh",
    "ulke": "Mısır",
@@ -33,9 +67,7 @@
    "link": "https://kiwi.com/u/uc8br4qpyc",
    "satici": "Kiwi.com · 1 kişilik aramada, 3 kaynakta doğrulandı",
    "vize": "Vizesiz giriş"
-  }
- ],
- "onceki": [
+  },
   {
    "sehir": "Debrecen",
    "ulke": "Macaristan",
@@ -195,38 +227,6 @@
    "link": "https://kiwi.com/u/bdf8syqmy7",
    "satici": "Kiwi.com · 4 kişilik aramada (yeniden doğrulanamadı)",
    "vize": "Vize gerekli"
-  },
-  {
-   "sehir": "Seul",
-   "ulke": "Güney Kore",
-   "bayrak": "🇰🇷",
-   "rota": "IST ⇄ ICN · 1 aktarma (Pekin) · gidiş 19 sa 40 dk",
-   "havayolu": "Air China",
-   "tarih": "29 Ocak – 13 Şubat 2027",
-   "sure": "14 gece",
-   "fiyat": 15930,
-   "toplam": 15930,
-   "kisi": 1,
-   "img": "img/seul-261212.jpg",
-   "link": "https://kiwi.com/u/kn4n7vyck9",
-   "satici": "Kiwi.com · 1 kişilik aramada · 1 bagaj dahil (yeniden doğrulanamadı)",
-   "vize": "Elektronik izin"
-  },
-  {
-   "sehir": "Seul",
-   "ulke": "Güney Kore",
-   "bayrak": "🇰🇷",
-   "rota": "IST ⇄ ICN · 1 aktarma (Pekin) · gidiş 25 sa",
-   "havayolu": "Air China",
-   "tarih": "24 Şubat – 2 Mart 2027",
-   "sure": "6 gece",
-   "fiyat": 19914,
-   "toplam": 19914,
-   "kisi": 1,
-   "img": "img/seul-261211.jpg",
-   "link": "https://kiwi.com/u/s7n4vvbrtr",
-   "satici": "Kiwi.com · 1 kişilik aramada doğrulandı · 1 bagaj dahil",
-   "vize": "Elektronik izin"
   }
  ],
  "not": "Fiyatlar kişi başı gidiş-dönüş, vergiler dahil, bagaj hariç. Kişi sayısı her satırda belirtilen aramada hesaplanmıştır. Fiyatlar tarama fiyatlarıdır, satıcı sitesinde değişebilir."
