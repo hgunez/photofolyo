@@ -1,7 +1,23 @@
 {
- "guncelleme": "15.12.2026",
- "baslik": "İtalya: Milano 6.604 TL, Roma 7.906 TL",
+ "guncelleme": "16.12.2026",
+ "baslik": "Göteborg 4.584 TL, Milano 6.604 TL",
  "guncel": [
+  {
+   "sehir": "Göteborg",
+   "ulke": "İsveç",
+   "bayrak": "🇸🇪",
+   "rota": "AYT ⇄ GOT · direkt",
+   "havayolu": "Pegasus",
+   "tarih": "26 Aralık 2026 – 2 Ocak 2027",
+   "sure": "7 gece",
+   "fiyat": 4584,
+   "toplam": 4584,
+   "kisi": 1,
+   "img": "img/goteborg-261216.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20GOT%20on%202026-12-26%20through%202027-01-02%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı",
+   "vize": "Schengen vizesi"
+  },
   {
    "sehir": "Milano",
    "ulke": "İtalya",
@@ -13,11 +29,13 @@
    "fiyat": 6604,
    "toplam": 6604,
    "kisi": 1,
-   "img": "img/milano-261215.jpg",
+   "img": "img/milano-261216.jpg",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20MXP%20on%202027-01-19%20through%202027-01-22%20economy%20nonstop&curr=TRY&hl=tr",
-   "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı (Kiwi'de 7.048 TL)",
+   "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı",
    "vize": "Schengen vizesi"
-  },
+  }
+ ],
+ "onceki": [
   {
    "sehir": "Roma",
    "ulke": "İtalya",
@@ -33,9 +51,7 @@
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20SAW%20to%20FCO%20on%202027-03-23%20through%202027-03-28%20economy%20nonstop&curr=TRY&hl=tr",
    "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı (Kiwi'de 8.403 TL)",
    "vize": "Schengen vizesi"
-  }
- ],
- "onceki": [
+  },
   {
    "sehir": "Şarm El-Şeyh",
    "ulke": "Mısır",
@@ -211,22 +227,6 @@
    "link": "https://kiwi.com/u/csbwxqc8hh",
    "satici": "Kiwi.com · 4 kişilik aramada (fiyat yeniden doğrulanamadı)",
    "vize": "Schengen vizesi"
-  },
-  {
-   "sehir": "Londra",
-   "ulke": "Birleşik Krallık",
-   "bayrak": "🇬🇧",
-   "rota": "AYT ⇄ LTN · direkt · gidiş 4 sa 45 dk · dönüş Stansted'den",
-   "havayolu": "easyJet / SunExpress",
-   "tarih": "24 – 25 Şubat 2027",
-   "sure": "1 gece",
-   "fiyat": 4875,
-   "toplam": 19500,
-   "kisi": 4,
-   "img": "img/londra-261212.jpg",
-   "link": "https://kiwi.com/u/bdf8syqmy7",
-   "satici": "Kiwi.com · 4 kişilik aramada (yeniden doğrulanamadı)",
-   "vize": "Vize gerekli"
   }
  ],
  "not": "Fiyatlar kişi başı gidiş-dönüş, vergiler dahil, bagaj hariç. Kişi sayısı her satırda belirtilen aramada hesaplanmıştır. Fiyatlar tarama fiyatlarıdır, satıcı sitesinde değişebilir."
