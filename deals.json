@@ -1,7 +1,105 @@
 {
- "guncelleme": "16.12.2026",
- "baslik": "Göteborg 4.584 TL, Milano 6.604 TL",
+ "guncelleme": "23.12.2026 13:25",
+ "baslik": "Manchester 2.414 TL, Bristol 2.502 TL",
  "guncel": [
+  {
+   "sehir": "Bristol",
+   "ulke": "Birleşik Krallık",
+   "bayrak": "🇬🇧",
+   "rota": "AYT ⇄ BRS · direkt · gidiş 4 sa 50 dk",
+   "havayolu": "easyJet",
+   "tarih": "13 – 20 Şubat 2027",
+   "sure": "7 gece",
+   "fiyat": 2502,
+   "toplam": 2502,
+   "kisi": 1,
+   "img": "img/bristol-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20BRS%20on%202027-02-13%20through%202027-02-20%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada",
+   "vize": "Vize gerekli"
+  },
+  {
+   "sehir": "Nürnberg",
+   "ulke": "Almanya",
+   "bayrak": "🇩🇪",
+   "rota": "AYT ⇄ NUE · direkt · gidiş 3 sa 50 dk",
+   "havayolu": "Corendon",
+   "tarih": "28 – 30 Mart 2027",
+   "sure": "2 gece",
+   "fiyat": 3397,
+   "toplam": 3397,
+   "kisi": 1,
+   "img": "img/nurnberg-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20NUE%20on%202027-03-28%20through%202027-03-30%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada",
+   "vize": "Schengen vizesi"
+  },
+  {
+   "sehir": "Londra",
+   "ulke": "Birleşik Krallık",
+   "bayrak": "🇬🇧",
+   "rota": "AYT ⇄ LGW · direkt · gidiş 4 sa 40 dk",
+   "havayolu": "easyJet",
+   "tarih": "12 – 19 Şubat 2027",
+   "sure": "7 gece",
+   "fiyat": 3297,
+   "toplam": 3297,
+   "kisi": 1,
+   "img": "img/londra-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20LGW%20on%202027-02-12%20through%202027-02-19%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada",
+   "vize": "Vize gerekli"
+  },
+  {
+   "sehir": "Bükreş",
+   "ulke": "Romanya",
+   "bayrak": "🇷🇴",
+   "rota": "AYT ⇄ OTP · direkt · gidiş 1 sa 50 dk",
+   "havayolu": "Pegasus",
+   "tarih": "2 – 9 Şubat 2027",
+   "sure": "7 gece",
+   "fiyat": 3324,
+   "toplam": 3324,
+   "kisi": 1,
+   "img": "img/bukres-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20OTP%20on%202027-02-02%20through%202027-02-09%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada",
+   "vize": "Schengen vizesi"
+  },
+  {
+   "sehir": "Astana",
+   "ulke": "Kazakistan",
+   "bayrak": "🇰🇿",
+   "rota": "SAW ⇄ NQZ · direkt · gidiş 5 sa",
+   "havayolu": "AJet",
+   "tarih": "11 – 15 Ekim 2027",
+   "sure": "4 gece",
+   "fiyat": 10077,
+   "toplam": 10077,
+   "kisi": 1,
+   "img": "img/astana-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SAW%20to%20NQZ%20on%202027-10-11%20through%202027-10-15%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada",
+   "vize": "Vizesiz giriş"
+  },
+  {
+   "sehir": "Manchester",
+   "ulke": "Birleşik Krallık",
+   "bayrak": "🇬🇧",
+   "rota": "DLM ⇄ MAN · direkt · gidiş 4 sa 35 dk",
+   "havayolu": "easyJet",
+   "tarih": "16 – 20 Şubat 2027",
+   "sure": "4 gece",
+   "fiyat": 2414,
+   "toplam": 2414,
+   "kisi": 1,
+   "img": "img/manchester-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20DLM%20to%20MAN%20on%202027-02-16%20through%202027-02-20%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Google Flights · 1 kişilik aramada",
+   "vize": "Vize gerekli"
+  }
+ ],
+ "onceki": [
   {
    "sehir": "Göteborg",
    "ulke": "İsveç",
@@ -33,9 +131,7 @@
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20MXP%20on%202027-01-19%20through%202027-01-22%20economy%20nonstop&curr=TRY&hl=tr",
    "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı",
    "vize": "Schengen vizesi"
-  }
- ],
- "onceki": [
+  },
   {
    "sehir": "Roma",
    "ulke": "İtalya",
@@ -101,22 +197,6 @@
    "vize": "Schengen vizesi"
   },
   {
-   "sehir": "Bükreş",
-   "ulke": "Romanya",
-   "bayrak": "🇷🇴",
-   "rota": "AYT ⇄ OTP · direkt",
-   "havayolu": "Pegasus",
-   "tarih": "16 – 23 Şubat 2027",
-   "sure": "7 gece",
-   "fiyat": 3913,
-   "toplam": 3913,
-   "kisi": 1,
-   "img": "img/bukres-261213.jpg",
-   "link": "https://kiwi.com/u/uqc6tnd35j",
-   "satici": "Kiwi.com · 1 kişilik aramada, 2 kaynakta doğrulandı",
-   "vize": "Vize gerekli"
-  },
-  {
    "sehir": "Cluj-Napoca",
    "ulke": "Romanya",
    "bayrak": "🇷🇴",
@@ -130,22 +210,6 @@
    "img": "img/cluj-napoca-261213.jpg",
    "link": "https://kiwi.com/u/gcuzhsqmwp",
    "satici": "Kiwi.com · 1 kişilik aramada, 2 kaynakta doğrulandı",
-   "vize": "Vize gerekli"
-  },
-  {
-   "sehir": "Londra",
-   "ulke": "Birleşik Krallık",
-   "bayrak": "🇬🇧",
-   "rota": "AYT ⇄ LGW · direkt · gidiş 4 sa 45 dk",
-   "havayolu": "SunExpress / easyJet",
-   "tarih": "23 – 27 Şubat 2027",
-   "sure": "4 gece",
-   "fiyat": 4750,
-   "toplam": 4750,
-   "kisi": 1,
-   "img": "img/londra-261213.jpg",
-   "link": "https://kiwi.com/u/886u2sbspd",
-   "satici": "Kiwi.com · 1 kişilik aramada 13.12.2026 00:11 taramasında yeniden doğrulandı",
    "vize": "Vize gerekli"
   },
   {
@@ -194,22 +258,6 @@
    "img": "img/budapeste-261212.jpg",
    "link": "https://www.google.com/travel/flights?q=Flights%20to%20BUD%20from%20IST%20on%202027-01-19%20through%202027-01-26%20nonstop%20for%201%20adult&curr=TRY&hl=en&gl=TR",
    "satici": "Google Flights (Tineo) · 1 kişilik aramada doğrulandı",
-   "vize": "Schengen vizesi"
-  },
-  {
-   "sehir": "Nürnberg",
-   "ulke": "Almanya",
-   "bayrak": "🇩🇪",
-   "rota": "AYT ⇄ NUE · direkt · gidiş 3 sa 50 dk",
-   "havayolu": "Corendon",
-   "tarih": "27 Aralık 2026 – 3 Ocak 2027",
-   "sure": "7 gece",
-   "fiyat": 4502,
-   "toplam": 18007,
-   "kisi": 4,
-   "img": "img/nurnberg-261212.jpg",
-   "link": "https://kiwi.com/u/2h8x4sbypy",
-   "satici": "Kiwi.com · 4 kişilik aramada",
    "vize": "Schengen vizesi"
   },
   {
