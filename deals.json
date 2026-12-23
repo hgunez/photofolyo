@@ -1,7 +1,57 @@
 {
- "guncelleme": "23.12.2026 19:50",
- "baslik": "Eindhoven 7.826 TL, Amsterdam 8.293 TL",
+ "guncelleme": "23.12.2026 19:55",
+ "baslik": "Zürih 5.323 TL, Basel 5.899 TL",
  "guncel": [
+  {
+   "sehir": "Zürih",
+   "ulke": "İsviçre",
+   "bayrak": "🇨🇭",
+   "rota": "SAW ⇄ ZRH · direkt · gidiş 3 sa 10 dk",
+   "havayolu": "AJet",
+   "tarih": "14 – 20 Ocak 2027",
+   "sure": "6 gece",
+   "fiyat": 5323,
+   "toplam": 5323,
+   "kisi": 1,
+   "img": "img/zrh-isv-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SAW%20to%20ZRH%20on%202027-01-14%20through%202027-01-20%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Trip.com fiyatı · 1 kişilik aramada",
+   "vize": "Schengen vizesi"
+  },
+  {
+   "sehir": "Basel",
+   "ulke": "İsviçre",
+   "bayrak": "🇨🇭",
+   "rota": "SAW ⇄ BSL · direkt · gidiş 3 sa 15 dk",
+   "havayolu": "AJet",
+   "tarih": "8 – 15 Şubat 2027",
+   "sure": "7 gece",
+   "fiyat": 5899,
+   "toplam": 5899,
+   "kisi": 1,
+   "img": "img/bsl-isv-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SAW%20to%20BSL%20on%202027-02-08%20through%202027-02-15%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "1 kişilik aramada",
+   "vize": "Schengen vizesi"
+  },
+  {
+   "sehir": "Cenevre",
+   "ulke": "İsviçre",
+   "bayrak": "🇨🇭",
+   "rota": "SAW ⇄ GVA · direkt · gidiş 3 sa 15 dk",
+   "havayolu": "Pegasus",
+   "tarih": "1 – 2 Şubat 2027",
+   "sure": "1 gece",
+   "fiyat": 7077,
+   "toplam": 7077,
+   "kisi": 1,
+   "img": "img/gva-isv-261223.jpg",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SAW%20to%20GVA%20on%202027-02-01%20through%202027-02-02%20economy%20nonstop&curr=TRY&hl=tr",
+   "satici": "Pegasus fiyatı · 1 kişilik aramada",
+   "vize": "Schengen vizesi"
+  }
+ ],
+ "onceki": [
   {
    "sehir": "Eindhoven",
    "ulke": "Hollanda",
@@ -49,9 +99,7 @@
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20SAW%20to%20RTM%20on%202027-01-19%20through%202027-01-25%20economy%20nonstop&curr=TRY&hl=tr",
    "satici": "Pegasus fiyatı · 1 kişilik aramada",
    "vize": "Schengen vizesi"
-  }
- ],
- "onceki": [
+  },
   {
    "sehir": "Milano",
    "ulke": "İtalya",
@@ -195,54 +243,6 @@
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20DLM%20to%20MAN%20on%202027-02-16%20through%202027-02-20%20economy%20nonstop&curr=TRY&hl=tr",
    "satici": "Google Flights · 1 kişilik aramada",
    "vize": "Vize gerekli"
-  },
-  {
-   "sehir": "Göteborg",
-   "ulke": "İsveç",
-   "bayrak": "🇸🇪",
-   "rota": "AYT ⇄ GOT · direkt",
-   "havayolu": "Pegasus",
-   "tarih": "26 Aralık 2026 – 2 Ocak 2027",
-   "sure": "7 gece",
-   "fiyat": 4584,
-   "toplam": 4584,
-   "kisi": 1,
-   "img": "img/goteborg-261216.jpg",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20GOT%20on%202026-12-26%20through%202027-01-02%20economy%20nonstop&curr=TRY&hl=tr",
-   "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı",
-   "vize": "Schengen vizesi"
-  },
-  {
-   "sehir": "Milano",
-   "ulke": "İtalya",
-   "bayrak": "🇮🇹",
-   "rota": "AYT ⇄ MXP · direkt",
-   "havayolu": "SunExpress",
-   "tarih": "19 – 22 Ocak 2027",
-   "sure": "3 gece",
-   "fiyat": 6604,
-   "toplam": 6604,
-   "kisi": 1,
-   "img": "img/milano-261216.jpg",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20AYT%20to%20MXP%20on%202027-01-19%20through%202027-01-22%20economy%20nonstop&curr=TRY&hl=tr",
-   "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı",
-   "vize": "Schengen vizesi"
-  },
-  {
-   "sehir": "Roma",
-   "ulke": "İtalya",
-   "bayrak": "🇮🇹",
-   "rota": "SAW ⇄ FCO · direkt",
-   "havayolu": "AJet",
-   "tarih": "23 – 28 Mart 2027",
-   "sure": "5 gece",
-   "fiyat": 7906,
-   "toplam": 7906,
-   "kisi": 1,
-   "img": "img/roma-261215.jpg",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20SAW%20to%20FCO%20on%202027-03-23%20through%202027-03-28%20economy%20nonstop&curr=TRY&hl=tr",
-   "satici": "Google Flights · 1 kişilik aramada, 3 kaynakta doğrulandı (Kiwi'de 8.403 TL)",
-   "vize": "Schengen vizesi"
   }
  ],
  "not": "Fiyatlar kişi başı gidiş-dönüş, vergiler dahil, bagaj hariç. Kişi sayısı her satırda belirtilen aramada hesaplanmıştır. Fiyatlar tarama fiyatlarıdır, satıcı sitesinde değişebilir."
